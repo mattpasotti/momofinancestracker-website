@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.000
+Open Opdrachten, ga naar Alle opdrachten en tik op +.
+
+2
+00:00:02.000 --> 00:00:03.500
+Als Opdrachten vraagt wat je opdracht moet doen, tik dan op Wijzig om hem zelf te maken.
+
+3
+00:00:03.500 --> 00:00:10.000
+Tik op Zoek, tik op Automatisering, zoek naar Wallet en kies Als ik op een Wallet-kaart of -pas tik.
+
+4
+00:00:10.000 --> 00:00:16.000
+Tik op Elke kaart, vink de kaarten waarmee je betaalt aan en tik op ✓. Vink passen uit waarmee je nooit betaalt, zoals ov-kaarten. Nuvola Finance onthoudt van welke rekening elke kaart betaalt.
+
+5
+00:00:16.000 --> 00:00:17.500
+Tik op › aan het eind van het Als-blok. Laat Automatisering aan en zet Meld uit.
+
+6
+00:00:17.500 --> 00:00:35.000
+Zoek naar Tekst en voeg de actie Tekst toe. Tik erin, tik op Selecteer variabele en dan op Transactie. Tik op het blauwe label Transactie en kies Bedrag. Laat verder niets in het veld staan.
+
+7
+00:00:35.000 --> 00:00:39.000
+Zoek naar Nuvola en kies Betaling opslaan in Nuvola. De actie komt onder het tekstblok.
+
+8
+00:00:39.000 --> 00:00:46.000
+Tik op Bedrag en dan op Tekst in de balk boven het toetsenbord. Bij Bedrag mag alleen Tekst staan.
+
+9
+00:00:46.000 --> 00:01:06.000
+Tik op Handelaar, kies Selecteer variabele, tik op Transactie en kies Handelaar. Doe hetzelfde voor Kaart (kies Kaart of pas). Tik dan op ⌄ om meer te zien, tik op Rekening en kies waar betalingen met een nieuwe kaart eerst heen gaan.
+
+10
+00:01:06.000 --> 00:01:07.900
+Tik bovenaan op de naam, kies Wijzig naam en noem hem Nuvola Finance. Tik op ‹ om te bewaren.

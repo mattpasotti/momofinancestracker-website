@@ -6,6 +6,7 @@
         const toggle = document.querySelector(".menu-toggle");
 
         showFoundingOffer();
+        handleMissingTutorialVideos();
 
         if (toggle && nav) {
             toggle.addEventListener("click", function () {
@@ -21,6 +22,26 @@
             });
         }
     });
+
+    // Wallet setup tutorials: until a video file is uploaded its <source> fails to load, and the
+    // page says "coming soon" instead of showing an empty player.
+    function handleMissingTutorialVideos() {
+        document.querySelectorAll("video[data-tutorial]").forEach(function (video) {
+            const source = video.querySelector("source");
+            if (!source) return;
+            const showNote = function () {
+                video.hidden = true;
+                const note = video.parentElement.querySelector(".video-soon");
+                if (note) note.hidden = false;
+                // A trailing step belongs to the video; without it, it reads out of context.
+                const extra = video.parentElement.querySelector(".video-last-step");
+                if (extra) extra.hidden = true;
+            };
+            // The request can fail before this runs, so check whether it already gave up too.
+            if (video.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) showNote();
+            else source.addEventListener("error", showNote);
+        });
+    }
 
     // Founding members: shown only while the offer is open and slots remain. Any failure
     // leaves the banner hidden, so the page never claims an offer that is not there.

@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.000
+Apri Comandi Rapidi, vai su Tutti i comandi rapidi e tocca +.
+
+2
+00:00:02.000 --> 00:00:03.500
+Quando Comandi Rapidi ti chiede cosa deve fare il comando, tocca Modifica per crearlo tu.
+
+3
+00:00:03.500 --> 00:00:10.000
+Tocca Cerca, tocca Automazione, cerca Wallet e scegli Quando tocco una carta o un pass di Wallet.
+
+4
+00:00:10.000 --> 00:00:16.000
+Tocca Qualsiasi carta, seleziona le carte con cui paghi e tocca ✓. Deseleziona i pass con cui non paghi mai, come quelli dei trasporti. Nuvola Finance ricorda da quale conto paga ogni carta.
+
+5
+00:00:16.000 --> 00:00:17.500
+Tocca › alla fine del blocco Quando. Lascia Automazione attiva e disattiva Notifica.
+
+6
+00:00:17.500 --> 00:00:35.000
+Cerca Testo e aggiungi l'azione Testo. Tocca al suo interno, tocca Seleziona variabile, poi Transazione. Tocca il blocchetto blu Transazione e scegli Importo. Non lasciare altro nel campo.
+
+7
+00:00:35.000 --> 00:00:39.000
+Cerca Nuvola e scegli Salva pagamento in Nuvola. L'azione va sotto il blocco Testo.
+
+8
+00:00:39.000 --> 00:00:46.000
+Tocca Importo, poi tocca Testo nella barra sopra la tastiera. Importo deve mostrare solo Testo.
+
+9
+00:00:46.000 --> 00:01:06.000
+Tocca Esercente, scegli Seleziona variabile, tocca Transazione e scegli Esercente. Fai lo stesso per Carta (scegli Carta o pass). Poi tocca ⌄ per vedere altro, tocca Conto e scegli dove vanno all'inizio i pagamenti con una carta nuova.
+
+10
+00:01:06.000 --> 00:01:07.900
+Tocca il nome in alto, scegli Rinomina e chiamalo Nuvola Finance. Tocca ‹ per salvare.

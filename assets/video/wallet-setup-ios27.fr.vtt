@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.000
+Ouvrez Raccourcis, allez dans Tous les raccourcis et touchez +.
+
+2
+00:00:02.000 --> 00:00:03.500
+Quand Raccourcis vous demande ce que doit faire votre raccourci, touchez Modifier pour le créer vous-même.
+
+3
+00:00:03.500 --> 00:00:10.000
+Touchez Rechercher, touchez Automatisation, cherchez Cartes et choisissez Quand je touche une carte ou un pass Cartes.
+
+4
+00:00:10.000 --> 00:00:16.000
+Touchez N'importe quelle carte, cochez les cartes avec lesquelles vous payez et touchez ✓. Décochez les pass avec lesquels vous ne payez jamais, comme les titres de transport. Nuvola Finance retient le compte associé à chaque carte.
+
+5
+00:00:16.000 --> 00:00:17.500
+Touchez › à la fin du bloc Quand. Laissez Automatisation activé et désactivez Avertir.
+
+6
+00:00:17.500 --> 00:00:35.000
+Cherchez Texte et ajoutez l'action Texte. Touchez à l'intérieur, touchez Sélectionner une variable, puis Transaction. Touchez l'étiquette bleue Transaction et choisissez Montant. Ne laissez rien d'autre dans le champ.
+
+7
+00:00:35.000 --> 00:00:39.000
+Cherchez Nuvola et choisissez Enregistrer le paiement dans Nuvola. L'action se place sous le bloc Texte.
+
+8
+00:00:39.000 --> 00:00:46.000
+Touchez Montant, puis touchez Texte dans la barre au-dessus du clavier. Montant ne doit afficher que Texte.
+
+9
+00:00:46.000 --> 00:01:06.000
+Touchez Commerçant, choisissez Sélectionner une variable, touchez Transaction et choisissez Commerçant. Faites de même pour Carte (choisissez Carte ou pass). Touchez ensuite ⌄ pour afficher plus, touchez Compte et choisissez où vont d'abord les paiements avec une nouvelle carte.
+
+10
+00:01:06.000 --> 00:01:07.900
+Touchez le nom en haut, choisissez Renommer et appelez-le Nuvola Finance. Touchez ‹ pour enregistrer.

@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.000
+Open Shortcuts, go to All Shortcuts and tap +.
+
+2
+00:00:02.000 --> 00:00:03.500
+When Shortcuts asks what your shortcut should do, tap Edit to build it yourself.
+
+3
+00:00:03.500 --> 00:00:10.000
+Tap Search, tap Automation, search for Wallet and choose When I tap a Wallet Card or Pass.
+
+4
+00:00:10.000 --> 00:00:16.000
+Tap Any Card, tick the cards you pay with and tap ✓. Untick passes you never pay with, such as transit cards. Nuvola Finance remembers which account each card pays from.
+
+5
+00:00:16.000 --> 00:00:17.500
+Tap › at the end of the When block. Leave Automation on and turn Notify off.
+
+6
+00:00:17.500 --> 00:00:35.000
+Search for Text and add the Text action. Tap inside it, tap Select Variable, then Transaction. Tap the blue Transaction token and pick Amount. Leave nothing else in the box.
+
+7
+00:00:35.000 --> 00:00:39.000
+Search for Nuvola and choose Save Payment to Nuvola. It goes below the Text block.
+
+8
+00:00:39.000 --> 00:00:46.000
+Tap Amount, then tap Text in the bar above the keyboard. Amount must show only Text.
+
+9
+00:00:46.000 --> 00:01:06.000
+Tap Merchant, choose Select Variable, tap Transaction and pick Merchant. Do the same for Card (pick Card or Pass). Then tap ⌄ to show more, tap Account and choose where payments with a new card go at first.
+
+10
+00:01:06.000 --> 00:01:07.900
+Tap the name at the top, choose Rename and call it Nuvola Finance. Tap ‹ to save.

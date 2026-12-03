@@ -169,12 +169,7 @@ p strong {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: linear-gradient(135deg, var(--brand-orange), var(--brand-orange-soft));
-    display: grid;
-    place-items: center;
-    color: var(--header-dark);
-    font-weight: 800;
-    font-size: 17px;
+    display: block;
 }
 
 .nav-links {
@@ -1127,3 +1122,15 @@ section {
         scroll-behavior: auto !important;
     }
 }
+
+/* Wallet setup video tutorials (wallet-setup.html) */
+.tutorial-video { margin-top: 32px; scroll-margin-top: 90px; }
+.tutorial-video video {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    margin: 12px auto 0;
+    border-radius: 18px;
+    background: #000;
+}
+.tutorial-video .video-soon { margin-top: 12px; }
